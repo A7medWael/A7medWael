@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=2500&pause=2000&color=58A6FF&center=true&vCenter=true&width=700&height=50&lines=Hi%2C+I'm+Ahmed+Wael!;.NET+Developer+%7C+MCSA;Windows+Server+%26+Cloud;Welcome+to+my+profile+%F0%9F%91%8B" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=2500&pause=2000&color=58A6FF&center=true&vCenter=true&width=700&height=50&lines=Hi%2C+I'm+Ahmed+Wael!;.NET+Developer;Windows+Server+%26+Cloud+Skills;Welcome+to+my+profile+%F0%9F%91%8B" alt="Typing SVG" /></a>
 
 </div>
 
@@ -22,7 +22,7 @@ I'm a **.NET Developer** with hands-on knowledge of C#, .NET, ASP.NET Core, and 
 
 - 🎓 Graduate of the **Faculty of Computers and Information**
 - 💼 .NET Developer at **G-Empire**
-- 🏅 **MCSA certified** — skills in **Windows Server** and **Cloud**
+- 🛠️ Skills in **Windows Server** and **Cloud** (currently taking an MCSA course)
 - 🍽️ Built **Swift (SwiftERP / SwiftE-Menu)** — a multi-restaurant management & e-menu system
 - 💆 Built **BeautySpaERP** — an ERP system for beauty & spa businesses
 - 📱 Built the **server side** of **[The Crepe Company](https://apps.apple.com/eg/app/the-crepe-company/id6834768264?l=ar)** app, live on the **App Store**
@@ -62,7 +62,6 @@ I'm a **.NET Developer** with hands-on knowledge of C#, .NET, ASP.NET Core, and 
 ![Azure](https://img.shields.io/badge/azure-%230078D4.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![Cloud](https://img.shields.io/badge/Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![MCSA](https://img.shields.io/badge/MCSA-Microsoft%20Certified-00A4EF?style=for-the-badge&logo=microsoft&logoColor=white)
 ![AI Agents](https://img.shields.io/badge/AI%20Agents-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23181717.svg?style=for-the-badge&logo=github&logoColor=white)
