@@ -8,6 +8,7 @@
 
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/A7medWael)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-wael-409697233)
+[![Download CV](https://img.shields.io/badge/-Download%20CV-D14836?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Ahmed_Wael_Backend_NET_CV.pdf)
 ![Cairo, Egypt](https://img.shields.io/badge/-Cairo%2C%20Egypt-2F81F7?style=for-the-badge&logo=googlemaps&logoColor=white)
 <img src="https://komarev.com/ghpvc/?username=A7medWael&label=Profile%20views&color=58a6ff&style=for-the-badge" alt="Profile views" />
 
