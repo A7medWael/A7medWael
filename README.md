@@ -24,7 +24,7 @@ I'm a **Back-End ASP.NET Core Developer** with hands-on knowledge of C#, .NET, A
 - 💆 Built **BeautySpaERP** — an ERP system for beauty & spa businesses
 - 📱 Built the **backend** of **[The Crepe Company](https://apps.apple.com/eg/app/the-crepe-company/id6834768264?l=ar)** app, live on the **App Store**
 - 🏭 Building business & ERP systems — invoices, warehouses, suppliers, clients and employees
-- 🌱 Currently building **«تنظيم» (Tanzim)** — an Arabic software solution for factories and businesses
+- 🌱 Building **«تنظيم» (Tanzim)** — my own Arabic system for managing factories & businesses
 - 📍 Based in **Cairo, Egypt**
 - ⚡ Interested in **Clean Architecture**, **CQRS**, and building reliable **REST APIs**
 
@@ -63,6 +63,16 @@ I'm a **Back-End ASP.NET Core Developer** with hands-on knowledge of C#, .NET, A
 ---
 
 ## 📌 Featured Projects
+
+### 🏭 «تنظيم» (Tanzim) — Factories & Business Management System
+`ASP.NET Core` `C#` `SQL Server` `ERP`
+- My own Arabic software system for managing factories and businesses: invoices, warehouses, suppliers, clients and employees, with a dashboard for sales, revenue and low-stock alerts.
+
+<div align="center">
+  <img src="./assets/tanzim-login.png" width="420" alt="Tanzim login screen" />
+  <br/><br/>
+  <img src="./assets/tanzim-dashboard.png" width="850" alt="Tanzim dashboard" />
+</div>
 
 ### 🛒 [E-Commerce](https://github.com/A7medWael/E-Commerce)
 `ASP.NET Core` `C#` `SQL Server`
