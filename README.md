@@ -29,6 +29,7 @@ I'm a **Back-End ASP.NET Core Developer** with hands-on knowledge of C#, .NET, A
 - 🌱 Building **«تنظيم» (Tanzim)** — my own Arabic system for managing factories & businesses
 - 📍 Based in **Cairo, Egypt**
 - 🏅 **MCSA** certified — hands-on experience with **Windows Server** and **Cloud**
+- 🤖 Good knowledge of **AI Agents** development and automation
 - ⚡ Interested in **Clean Architecture**, **CQRS**, and building reliable **REST APIs**
 
 ---
@@ -62,6 +63,7 @@ I'm a **Back-End ASP.NET Core Developer** with hands-on knowledge of C#, .NET, A
 ![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![Cloud](https://img.shields.io/badge/Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![MCSA](https://img.shields.io/badge/MCSA-Microsoft%20Certified-00A4EF?style=for-the-badge&logo=microsoft&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI%20Agents-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23181717.svg?style=for-the-badge&logo=github&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
