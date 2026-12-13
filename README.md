@@ -1,16 +1,104 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**A7medWael/A7medWael** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=2500&pause=2000&color=58A6FF&center=true&vCenter=true&width=700&height=50&lines=Hi%2C+I'm+Ahmed+Wael!;Back-End+ASP.NET+Core+Developer;Welcome+to+my+profile+%F0%9F%91%8B" alt="Typing SVG" /></a>
 
-Here are some ideas to get you started:
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/A7medWael)
+![Cairo, Egypt](https://img.shields.io/badge/-Cairo%2C%20Egypt-2F81F7?style=for-the-badge&logo=googlemaps&logoColor=white)
+<img src="https://komarev.com/ghpvc/?username=A7medWael&label=Profile%20views&color=58a6ff&style=for-the-badge" alt="Profile views" />
+
+</div>
+
+---
+
+## 🚀 About Me
+
+I'm a **Back-End ASP.NET Core Developer** with hands-on knowledge of C#, .NET, ASP.NET Core, and SQL Server, building web applications and business systems.
+
+- 🎓 Graduate of the **Faculty of Computers and Information**
+- 🏭 Building business & ERP systems — invoices, warehouses, suppliers, clients and employees
+- 🌱 Currently building **«تنظيم» (Tanzim)** — an Arabic software solution for factories and businesses
+- 📍 Based in **Cairo, Egypt**
+- ⚡ Interested in **Clean Architecture**, **CQRS**, and building reliable **REST APIs**
+
+---
+
+## 🛠️ Tech Stack
+
+**Front-End**
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+**Back-End**
+![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Entity Framework](https://img.shields.io/badge/Entity%20Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![REST API](https://img.shields.io/badge/RESTful%20API-25D366?style=for-the-badge)
+![LINQ](https://img.shields.io/badge/LINQ-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![MVC](https://img.shields.io/badge/ASP.NET%20MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Identity](https://img.shields.io/badge/ASP.NET%20Identity-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+
+**Architecture & Patterns**
+![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-000000?style=for-the-badge)
+![CQRS](https://img.shields.io/badge/CQRS-4B0082?style=for-the-badge)
+![SOLID](https://img.shields.io/badge/SOLID-FF6F00?style=for-the-badge)
+
+**DevOps & Tools**
+![Azure](https://img.shields.io/badge/azure-%230078D4.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23181717.svg?style=for-the-badge&logo=github&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+
+---
+
+## 📌 Featured Projects
+
+### 🛒 [E-Commerce](https://github.com/A7medWael/E-Commerce)
+`ASP.NET Core` `C#` `SQL Server`
+- An e-commerce web application with product and order management.
+
+### 🎓 [E-Learning](https://github.com/A7medWael/E-Learning)
+`ASP.NET Core` `C#` `EF Core`
+- An e-learning platform built with ASP.NET Core.
+
+### 🔌 [Api_Features](https://github.com/A7medWael/Api_Features)
+`ASP.NET Core Web API` `C#`
+- Advanced API features and best practices in ASP.NET Core.
+
+### 🧩 [CQRS](https://github.com/A7medWael/CQRS)
+`ASP.NET Core` `CQRS` `C#`
+- CQRS pattern implementation in .NET, separating commands from queries.
+
+### 🔐 [Identity](https://github.com/A7medWael/Identity)
+`ASP.NET Core` `Identity` `C#`
+- Authentication & authorization with ASP.NET Identity, including roles and permissions.
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=A7medWael&show_icons=true&theme=tokyonight&hide_border=true" alt="Ahmed Wael's GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=A7medWael&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com/?user=A7medWael&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+---
+
+<div align="center">
+
+📫 **Let's connect:** [github.com/A7medWael](https://github.com/A7medWael)
+
+*Thanks for visiting my profile! ⭐*
+
+</div>
