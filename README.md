@@ -82,9 +82,9 @@ I'm a **Back-End ASP.NET Core Developer** with hands-on knowledge of C#, .NET, A
   <img src="./assets/tanzim-dashboard.png" width="850" alt="Tanzim dashboard" />
 </div>
 
-### 🛒 [E-Commerce](https://github.com/A7medWael/E-Commerce)
-`ASP.NET Core` `C#` `SQL Server`
-- An e-commerce web application with product and order management.
+### 🛒 [E-Commerce](https://github.com/A7medWael/E-Commerce) — Freelance
+`ASP.NET Core` `C#` `SQL Server` `Stripe`
+- Freelance e-commerce web application with product and order management, ASP.NET Identity, role-based authorization and Stripe payments.
 
 ### 🎓 [E-Learning](https://github.com/A7medWael/E-Learning)
 `ASP.NET Core` `C#` `EF Core`
