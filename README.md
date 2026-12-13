@@ -72,6 +72,10 @@ I'm a **Back-End ASP.NET Core Developer** with hands-on knowledge of C#, .NET, A
 `ASP.NET Core Web API` `C#`
 - Advanced API features and best practices in ASP.NET Core.
 
+### 🛡️ [BlockerApiManagement](https://github.com/A7medWael/BlockerApiManagement)
+`ASP.NET Core Web API` `C#`
+- An ASP.NET Core Web API project for API management and request blocking.
+
 ---
 
 ## 📊 GitHub Stats
