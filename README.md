@@ -22,7 +22,7 @@ I'm a **.NET Developer** with hands-on knowledge of C#, .NET, ASP.NET Core, and 
 
 - 🎓 Graduate of the **Faculty of Computers and Information**
 - 💼 .NET Developer at **G-Empire**
-- 🏅 **MCSA certified** — I don't just build systems, I deploy and run them: **Windows Server administration** and **Cloud deployment** for production ERP/POS systems
+- 🏅 **MCSA certified** — skills in **Windows Server** and **Cloud**
 - 🍽️ Built **Swift (SwiftERP / SwiftE-Menu)** — a multi-restaurant management & e-menu system
 - 💆 Built **BeautySpaERP** — an ERP system for beauty & spa businesses
 - 📱 Built the **server side** of **[The Crepe Company](https://apps.apple.com/eg/app/the-crepe-company/id6834768264?l=ar)** app, live on the **App Store**
