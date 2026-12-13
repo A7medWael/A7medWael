@@ -21,7 +21,7 @@ I'm a **Back-End ASP.NET Core Developer** with hands-on knowledge of C#, .NET, A
 - 🎓 Graduate of the **Faculty of Computers and Information**
 - 💼 Backend Developer at **G-Empire**
 - 🍽️ Built **Swift (SwiftERP / SwiftE-Menu)** — a multi-restaurant management & e-menu system
-- 📱 Built **[The Crepe Company](https://apps.apple.com/eg/app/the-crepe-company/id6834768264?l=ar)** app, live on the **App Store**
+- 📱 Built the **backend** of **[The Crepe Company](https://apps.apple.com/eg/app/the-crepe-company/id6834768264?l=ar)** app, live on the **App Store**
 - 🏭 Building business & ERP systems — invoices, warehouses, suppliers, clients and employees
 - 🌱 Currently building **«تنظيم» (Tanzim)** — an Arabic software solution for factories and businesses
 - 📍 Based in **Cairo, Egypt**
@@ -81,7 +81,7 @@ I'm a **Back-End ASP.NET Core Developer** with hands-on knowledge of C#, .NET, A
 
 ### 📱 [The Crepe Company](https://apps.apple.com/eg/app/the-crepe-company/id6834768264?l=ar)
 `iOS App` `App Store` `Food & Drink`
-- A food-ordering app for The Crepe Company, live on the App Store — order your favorite crepe.
+- Built the backend of The Crepe Company's food-ordering app, live on the App Store — order your favorite crepe.
 
 [![Download on the App Store](https://img.shields.io/badge/Download_on_the-App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)](https://apps.apple.com/eg/app/the-crepe-company/id6834768264?l=ar)
 
