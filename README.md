@@ -72,14 +72,6 @@ I'm a **Back-End ASP.NET Core Developer** with hands-on knowledge of C#, .NET, A
 `ASP.NET Core Web API` `C#`
 - Advanced API features and best practices in ASP.NET Core.
 
-### 🧩 [CQRS](https://github.com/A7medWael/CQRS)
-`ASP.NET Core` `CQRS` `C#`
-- CQRS pattern implementation in .NET, separating commands from queries.
-
-### 🔐 [Identity](https://github.com/A7medWael/Identity)
-`ASP.NET Core` `Identity` `C#`
-- Authentication & authorization with ASP.NET Identity, including roles and permissions.
-
 ---
 
 ## 📊 GitHub Stats
