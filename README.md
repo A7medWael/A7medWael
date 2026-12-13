@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=2500&pause=2000&color=58A6FF&center=true&vCenter=true&width=700&height=50&lines=Hi%2C+I'm+Ahmed+Wael!;Back-End+ASP.NET+Core+Developer;Welcome+to+my+profile+%F0%9F%91%8B" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=2500&pause=2000&color=58A6FF&center=true&vCenter=true&width=700&height=50&lines=Hi%2C+I'm+Ahmed+Wael!;.NET+Developer;Welcome+to+my+profile+%F0%9F%91%8B" alt="Typing SVG" /></a>
 
 </div>
 
@@ -18,13 +18,13 @@
 
 ## 🚀 About Me
 
-I'm a **Back-End ASP.NET Core Developer** with hands-on knowledge of C#, .NET, ASP.NET Core, and SQL Server, building web applications and business systems.
+I'm a **.NET Developer** with hands-on knowledge of C#, .NET, ASP.NET Core, and SQL Server, building web applications and business systems.
 
 - 🎓 Graduate of the **Faculty of Computers and Information**
-- 💼 Backend Developer at **G-Empire**
+- 💼 .NET Developer at **G-Empire**
 - 🍽️ Built **Swift (SwiftERP / SwiftE-Menu)** — a multi-restaurant management & e-menu system
 - 💆 Built **BeautySpaERP** — an ERP system for beauty & spa businesses
-- 📱 Built the **backend** of **[The Crepe Company](https://apps.apple.com/eg/app/the-crepe-company/id6834768264?l=ar)** app, live on the **App Store**
+- 📱 Built the **server side** of **[The Crepe Company](https://apps.apple.com/eg/app/the-crepe-company/id6834768264?l=ar)** app, live on the **App Store**
 - 🏭 Building business & ERP systems — invoices, warehouses, suppliers, clients and employees
 - 🌱 Building **«تنظيم» (Tanzim)** — my own Arabic system for managing factories & businesses
 - 📍 Based in **Cairo, Egypt**
@@ -100,7 +100,7 @@ I'm a **Back-End ASP.NET Core Developer** with hands-on knowledge of C#, .NET, A
 
 ### 📱 [The Crepe Company](https://apps.apple.com/eg/app/the-crepe-company/id6834768264?l=ar)
 `iOS App` `App Store` `Food & Drink`
-- Built the backend of The Crepe Company's food-ordering app, live on the App Store — order your favorite crepe.
+- Built the server side of The Crepe Company's food-ordering app, live on the App Store — order your favorite crepe.
 
 [![Download on the App Store](https://img.shields.io/badge/Download_on_the-App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)](https://apps.apple.com/eg/app/the-crepe-company/id6834768264?l=ar)
 
