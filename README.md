@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=2500&pause=2000&color=58A6FF&center=true&vCenter=true&width=700&height=50&lines=Hi%2C+I'm+Ahmed+Wael!;.NET+Developer;Welcome+to+my+profile+%F0%9F%91%8B" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=2500&pause=2000&color=58A6FF&center=true&vCenter=true&width=700&height=50&lines=Hi%2C+I'm+Ahmed+Wael!;.NET+Developer+%7C+MCSA;Windows+Server+%26+Cloud;Welcome+to+my+profile+%F0%9F%91%8B" alt="Typing SVG" /></a>
 
 </div>
 
@@ -22,13 +22,13 @@ I'm a **.NET Developer** with hands-on knowledge of C#, .NET, ASP.NET Core, and 
 
 - 🎓 Graduate of the **Faculty of Computers and Information**
 - 💼 .NET Developer at **G-Empire**
+- 🏅 **MCSA certified** — I don't just build systems, I deploy and run them: **Windows Server administration** and **Cloud deployment** for production ERP/POS systems
 - 🍽️ Built **Swift (SwiftERP / SwiftE-Menu)** — a multi-restaurant management & e-menu system
 - 💆 Built **BeautySpaERP** — an ERP system for beauty & spa businesses
 - 📱 Built the **server side** of **[The Crepe Company](https://apps.apple.com/eg/app/the-crepe-company/id6834768264?l=ar)** app, live on the **App Store**
 - 🏭 Building business & ERP systems — invoices, warehouses, suppliers, clients and employees
 - 🌱 Building **«تنظيم» (Tanzim)** — my own Arabic system for managing factories & businesses
 - 📍 Based in **Cairo, Egypt**
-- 🏅 **MCSA** certified — hands-on experience with **Windows Server** and **Cloud**
 - 🤖 Good knowledge of **AI Agents** development and automation
 - ⚡ Interested in **Clean Architecture**, **CQRS**, and building reliable **REST APIs**
 
